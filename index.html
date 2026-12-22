@@ -7,7 +7,7 @@
 <title>your little corner of the internet</title>
 
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito+Sans:wght@400;600;700;800;900&display=swap');
+import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito+Sans:wght@400;600;700;800;900&display=swap');
 
 :root {
   --black: #171419;
@@ -703,6 +703,410 @@ img {
   *::after {
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+}
+  
+/* =================================
+   THE MESSY GIRL ERA
+================================= */
+
+:root {
+  --messy-pink: #ed91b6;
+  --messy-wine: #68283e;
+  --messy-teal: #43bdb6;
+  --messy-black: #171419;
+}
+
+/* less perfect background */
+
+body {
+  background-color: #d9aebe;
+  background-image:
+    url("images/leopard-background.jpg");
+  background-size: 380px;
+  background-attachment: fixed;
+}
+
+/* slightly imperfect main frame */
+
+.site {
+  max-width: 1020px;
+  border: 4px solid white;
+  outline: 2px solid #171419;
+  box-shadow: 10px 12px 0 rgba(30,15,25,.3);
+  transform: rotate(-0.2deg);
+}
+
+/* headers shouldn't all behave */
+
+.section-heading {
+  width: fit-content;
+  min-width: 75%;
+  padding: 8px 15px;
+  margin-left: -5px;
+  margin-bottom: 12px;
+  transform: rotate(-0.8deg);
+  box-shadow: 3px 3px 0 rgba(0,0,0,.18);
+}
+
+.section:nth-child(odd) .section-heading {
+  transform: rotate(.7deg);
+  margin-left: 5px;
+}
+
+.section-heading.teal {
+  transform: rotate(1deg);
+  width: 85%;
+}
+
+.section-heading.pink {
+  transform: rotate(-1.5deg);
+  width: 90%;
+}
+
+/* slightly chaotic columns */
+
+.profile-layout {
+  grid-template-columns: 255px minmax(0,1fr);
+  gap: 20px;
+  padding: 20px 17px;
+}
+
+.sidebar {
+  padding-top: 12px;
+}
+
+.main-content {
+  padding-top: 0;
+}
+
+/* make the sections feel collected */
+
+.sidebar .section:nth-child(2) {
+  margin-left: 9px;
+  margin-right: -5px;
+}
+
+.sidebar .section:nth-child(3) {
+  transform: rotate(.8deg);
+  margin-left: -4px;
+}
+
+.sidebar .section:nth-child(4) {
+  margin-left: 7px;
+}
+
+.sidebar .section:nth-child(5) {
+  transform: rotate(-1deg);
+  margin-right: 8px;
+}
+
+.main-content > .section:nth-child(odd) {
+  margin-left: 7px;
+}
+
+.main-content > .section:nth-child(even) {
+  margin-right: 8px;
+}
+
+/* profile picture */
+
+.avatar {
+  width: 94%;
+  height: 230px;
+  margin-left: 5px;
+  transform: rotate(-2deg);
+  border: 6px solid white;
+  outline: 1px solid #8c536b;
+  box-shadow: 5px 6px 0 rgba(0,0,0,.16);
+}
+
+/* cover image */
+
+.cover {
+  height: 215px;
+  transform: rotate(.5deg);
+  margin: 5px 0 14px;
+  border: 5px solid white;
+  box-shadow: 5px 6px 0 rgba(0,0,0,.15);
+}
+
+.cover-overlay h2 {
+  font-size: 26px;
+  text-shadow: 2px 2px 4px #171419;
+}
+
+/* welcome box */
+
+.intro {
+  width: 96%;
+  margin-left: 9px;
+  transform: rotate(-.7deg);
+  background: #f4d8e3;
+  border: 1px dashed #a45a76;
+  box-shadow: 5px 5px 0 #d9b4c5;
+  padding: 17px;
+}
+
+/* status panel */
+
+.current-status {
+  width: 94%;
+  margin-left: auto;
+  margin-right: 4px;
+  transform: rotate(.6deg);
+  background: #242029;
+  border-left: 7px solid var(--messy-teal);
+  box-shadow: 4px 4px 0 #b88a9e;
+}
+
+/* photos: scrapbook energy */
+
+.photo-grid {
+  grid-template-columns: 1.1fr .85fr 1fr;
+  gap: 13px 9px;
+  align-items: center;
+}
+
+.photo:nth-child(1) {
+  transform: rotate(-3deg);
+}
+
+.photo:nth-child(2) {
+  transform: rotate(2deg) translateY(8px);
+}
+
+.photo:nth-child(3) {
+  transform: rotate(-1deg) translateY(-5px);
+}
+
+.photo:nth-child(4) {
+  transform: rotate(2deg) translateY(5px);
+}
+
+.photo:nth-child(5) {
+  transform: rotate(-2deg);
+}
+
+.photo:nth-child(6) {
+  transform: rotate(3deg) translateY(-8px);
+}
+
+.photo img {
+  aspect-ratio: 1 / 1.2;
+  filter: saturate(.85) contrast(1.05);
+}
+
+.photo:hover {
+  position: relative;
+  z-index: 5;
+}
+
+/* friends are not a perfectly organised family portrait */
+
+.friends-grid {
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  gap: 15px 9px;
+}
+
+.friend:nth-child(odd) {
+  transform: rotate(-3deg);
+}
+
+.friend:nth-child(even) {
+  transform: rotate(2.5deg) translateY(7px);
+}
+
+.friend:nth-child(3n) {
+  transform: rotate(-1deg) translateY(-4px);
+}
+
+.friend img {
+  border: 5px solid white;
+  box-shadow: 3px 4px 0 #d5b4c2;
+}
+
+/* collage */
+
+.collage {
+  grid-template-columns: 1.3fr .8fr 1fr;
+  grid-template-rows: 125px 95px;
+  gap: 9px;
+  transform: rotate(-.7deg);
+}
+
+.collage img:nth-child(2) {
+  transform: rotate(3deg);
+}
+
+.collage img:nth-child(3) {
+  transform: rotate(-2deg);
+}
+
+.collage img:nth-child(4) {
+  transform: rotate(2deg);
+}
+
+.collage img:nth-child(5) {
+  transform: rotate(-3deg);
+}
+
+/* diary entries */
+
+.blog-entry {
+  width: 96%;
+  margin: 12px 0;
+  padding: 15px;
+  box-shadow: 3px 4px 0 #e1c5d1;
+}
+
+.blog-entry:nth-child(odd) {
+  margin-left: auto;
+  transform: rotate(1deg);
+}
+
+.blog-entry:nth-child(even) {
+  transform: rotate(-.8deg);
+}
+
+/* music */
+
+.music-list li:nth-child(odd) {
+  transform: rotate(-.4deg);
+}
+
+.music-list li:nth-child(even) {
+  transform: rotate(.5deg);
+}
+
+/* comments */
+
+.comment:nth-child(even) {
+  margin-left: 15px;
+}
+
+.comment:nth-child(odd) {
+  margin-right: 10px;
+}
+
+/* imperfect little labels */
+
+.label {
+  transform: rotate(-1deg);
+  display: inline-block;
+  margin: 4px 3px;
+}
+
+.label:nth-child(even) {
+  transform: rotate(2deg);
+}
+
+/* image frames */
+
+.sidebar-photo {
+  transform: rotate(1.5deg);
+  box-shadow: 4px 5px 0 #d4b4c2;
+}
+
+/* make the top feel less corporate */
+
+.topbar {
+  padding: 13px 18px;
+  border-bottom: 2px solid var(--messy-pink);
+}
+
+.logo {
+  font-size: 23px;
+  letter-spacing: -1.5px;
+}
+
+.navigation {
+  justify-content: flex-start;
+  padding-left: 8px;
+}
+
+.navigation a:nth-child(odd) {
+  transform: rotate(-1deg);
+}
+
+.navigation a:nth-child(even) {
+  transform: rotate(1deg);
+}
+
+/* random decorative details */
+
+.section {
+  position: relative;
+}
+
+.sidebar .section:nth-child(3)::after {
+  content: "PERSONAL FILE";
+  position: absolute;
+  right: -4px;
+  top: -8px;
+  background: #e8a0bd;
+  color: #3b2430;
+  padding: 4px 7px;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  transform: rotate(7deg);
+}
+
+.main-content > .section:nth-child(3)::after {
+  content: "ARCHIVED";
+  position: absolute;
+  right: 4px;
+  top: -5px;
+  color: white;
+  background: #68283e;
+  padding: 5px 8px;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  transform: rotate(5deg);
+}
+
+/* footer */
+
+.footer {
+  background: #171419;
+  border-top: 6px solid #ed91b6;
+  transform: rotate(.15deg);
+}
+
+/* mobile */
+
+@media(max-width:580px) {
+
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    order: 2;
+  }
+
+  .main-content {
+    order: 1;
+  }
+
+  .section-heading {
+    max-width: 95%;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
+  .friends-grid {
+    grid-template-columns: repeat(4,minmax(0,1fr));
+  }
+
+  .collage {
+    grid-template-rows: 100px 85px;
+  }
+
+  .cover {
+    height: 170px;
   }
 }
 </style>
