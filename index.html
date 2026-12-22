@@ -7,7 +7,7 @@
 <title>your little corner of the internet</title>
 
 <style>
-import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito+Sans:wght@400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Nunito+Sans:wght@400;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
   --black: #171419;
@@ -38,16 +38,13 @@ html {
 
 body {
   margin: 0;
-  padding: 25px 12px;
+  padding: 30px 14px;
   color: var(--ink);
-  font-family: 'Nunito Sans', Arial, sans-serif;
+  font-family: 'Space Grotesk', sans-serif;
   font-size: 12px;
-
-  /* Replace with your leopard-print background */
-  background-color: #e7b9c9;
-  background-image:
-    url("images/leopard-background.jpg");
-  background-size: 450px;
+  background-color: #b9a9b8;
+  background-image: url("images/leopard-background.jpg");
+  background-size: 420px;
   background-attachment: fixed;
   background-repeat: repeat;
 }
@@ -67,23 +64,24 @@ img {
   max-width: 100%;
 }
 
-/* MAIN SITE FRAME */
+/* main frame */
 
 .site {
   max-width: 1050px;
   margin: auto;
-  background: rgba(255,248,243,.96);
+  background: rgba(255,248,243,.97);
   border: 3px solid white;
   outline: 2px solid var(--black);
-  box-shadow: 5px 7px 0 rgba(30,20,28,.3);
+  box-shadow: 9px 10px 0 rgba(23,20,25,.35);
+  transform: rotate(-.15deg);
 }
 
-/* TOP BAR */
+/* top bar */
 
 .topbar {
   background: var(--black);
   color: white;
-  padding: 10px 16px;
+  padding: 12px 17px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -91,43 +89,48 @@ img {
 }
 
 .logo {
-  font-size: 19px;
-  font-weight: 900;
-  letter-spacing: -1px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -1.8px;
 }
 
 .logo span {
-  color: var(--pink);
+  color: var(--teal);
 }
 
 .topbar-right {
   font-family: 'DM Mono', monospace;
-  font-size: 10px;
+  font-size: 9px;
   color: var(--grey);
 }
 
 .topbar-right a {
-  color: var(--teal);
+  color: var(--pink);
 }
 
-/* NAVIGATION */
+/* navigation */
 
 .navigation {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   background: var(--wine);
-  border-bottom: 3px solid var(--hotpink);
+  border-bottom: 4px solid var(--teal);
+  padding-left: 8px;
 }
 
 .navigation a {
   color: white;
-  padding: 10px 13px;
+  padding: 11px 13px;
   font-size: 10px;
-  font-weight: 800;
+  font-weight: 700;
   text-decoration: none;
   border-right: 1px solid rgba(255,255,255,.15);
-  text-transform: lowercase;
+}
+
+.navigation a:nth-child(even) {
+  background: rgba(255,255,255,.05);
 }
 
 .navigation a:hover {
@@ -135,64 +138,76 @@ img {
   color: var(--black);
 }
 
-/* INTRO STRIP */
+/* status */
 
 .status-strip {
-  background: var(--blush);
-  padding: 8px 15px;
-  border-bottom: 1px solid var(--pink);
+  background: #e4d5e4;
+  padding: 9px 15px;
+  border-bottom: 1px dashed var(--wine);
   color: var(--wine);
   font-family: 'DM Mono', monospace;
-  font-size: 10px;
-  overflow: hidden;
+  font-size: 9px;
+  letter-spacing: .3px;
 }
 
-/* MAIN PROFILE GRID */
+/* layout */
 
 .profile-layout {
   display: grid;
-  grid-template-columns: 270px minmax(0,1fr);
-  gap: 15px;
-  padding: 16px;
+  grid-template-columns: 255px minmax(0,1fr);
+  gap: 20px;
+  padding: 20px 17px;
   align-items: start;
 }
-
-/* LEFT SIDEBAR */
 
 .sidebar,
 .main-content {
   min-width: 0;
 }
 
-.section {
-  margin-bottom: 14px;
+.sidebar {
+  padding-top: 12px;
 }
+
+.section {
+  margin-bottom: 19px;
+  position: relative;
+}
+
+/* headers */
 
 .section-heading {
   background: var(--black);
   color: white;
-  padding: 7px 10px;
+  padding: 8px 12px;
+  width: 85%;
   font-size: 11px;
-  font-weight: 900;
-  text-transform: lowercase;
-  letter-spacing: .6px;
-  border-left: 4px solid var(--hotpink);
-  margin-bottom: 9px;
+  font-weight: 700;
+  letter-spacing: .2px;
+  border-left: 5px solid var(--hotpink);
+  margin-bottom: 12px;
+  transform: rotate(-.8deg);
+  box-shadow: 3px 3px 0 rgba(0,0,0,.15);
 }
 
 .section-heading.teal {
   background: var(--deepteal);
   border-left-color: var(--pink);
+  width: 90%;
+  transform: rotate(1deg);
 }
 
 .section-heading.wine {
   background: var(--wine);
   border-left-color: var(--teal);
+  width: 80%;
 }
 
 .section-heading.pink {
   background: var(--hotpink);
   border-left-color: var(--black);
+  width: 88%;
+  transform: rotate(-1.2deg);
 }
 
 .section-heading.blue {
@@ -205,34 +220,39 @@ img {
   border-left-color: var(--teal);
 }
 
+/* profile */
+
 .sidebar-inner {
   padding: 0 4px;
 }
 
 .profile-name {
-  font-family: 'Nunito Sans', sans-serif;
-  font-weight: 900;
-  font-size: 25px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 27px;
   color: var(--wine);
   margin: 0 0 2px;
-  letter-spacing: -1px;
+  letter-spacing: -1.5px;
 }
 
 .profile-subtitle {
   color: var(--muted);
   font-family: 'DM Mono', monospace;
-  font-size: 10px;
+  font-size: 9px;
+  line-height: 1.7;
 }
 
 .avatar {
-  width: 100%;
-  height: 220px;
+  width: 94%;
+  height: 225px;
   object-fit: cover;
   object-position: center;
-  border: 4px solid white;
+  border: 6px solid white;
   outline: 1px solid var(--wine);
-  margin: 12px 0;
+  margin: 14px 0;
   background: var(--blush);
+  transform: rotate(-2deg);
+  box-shadow: 5px 6px 0 #c9aebe;
 }
 
 .profile-description {
@@ -250,12 +270,13 @@ img {
   color: var(--black);
   padding: 5px 9px;
   font-family: 'DM Mono', monospace;
-  font-size: 10px;
+  font-size: 9px;
   font-weight: bold;
   margin: 5px 0;
+  transform: rotate(-1deg);
 }
 
-/* PROFILE DETAILS */
+/* details */
 
 .detail-list {
   list-style: none;
@@ -264,31 +285,31 @@ img {
 }
 
 .detail-list li {
-  padding: 6px 0;
+  padding: 7px 0;
   border-bottom: 1px dotted var(--grey);
-  font-size: 11px;
+  font-size: 10px;
 }
 
 .detail-list strong {
   color: var(--wine);
 }
 
-/* CONTACT BOX */
+/* contact */
 
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 5px;
+  gap: 6px;
 }
 
 .contact-grid a {
   display: block;
-  padding: 7px 5px;
+  padding: 8px 5px;
   background: var(--blush);
   border: 1px solid var(--pink);
   color: var(--wine);
-  font-size: 10px;
-  font-weight: 800;
+  font-size: 9px;
+  font-weight: 700;
   text-decoration: none;
   text-align: center;
 }
@@ -298,16 +319,16 @@ img {
   color: var(--black);
 }
 
-/* INTERESTS */
+/* interests */
 
 .interests {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 6px;
+  gap: 7px;
 }
 
 .interest {
-  padding: 8px;
+  padding: 9px;
   background: #f4e6eb;
   border-left: 3px solid var(--pink);
   font-size: 10px;
@@ -318,39 +339,48 @@ img {
   border-left-color: var(--teal);
 }
 
+.interest:nth-child(3n) {
+  background: #e9e3f0;
+  border-left-color: var(--lavender);
+}
+
 .interest strong {
   display: block;
   color: var(--wine);
   margin-bottom: 3px;
 }
 
-/* SIDEBAR IMAGE */
+/* cat */
 
 .sidebar-photo {
-  width: 100%;
-  height: 190px;
+  width: 96%;
+  height: 185px;
   object-fit: cover;
-  border: 4px solid white;
+  border: 5px solid white;
   outline: 1px solid var(--wine);
+  transform: rotate(1.5deg);
+  box-shadow: 4px 5px 0 #c9aebe;
 }
 
-/* MAIN COVER */
+/* cover */
 
 .cover {
-  height: 190px;
+  height: 215px;
   position: relative;
   overflow: hidden;
-  border: 4px solid white;
+  border: 5px solid white;
   outline: 1px solid var(--wine);
   background: #4b424b;
-  margin-bottom: 9px;
+  margin: 5px 0 13px;
+  transform: rotate(.4deg);
+  box-shadow: 5px 6px 0 #c9aebe;
 }
 
 .cover img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(.72) saturate(.75);
+  filter: brightness(.78) saturate(.8);
 }
 
 .cover-overlay {
@@ -360,18 +390,16 @@ img {
   flex-direction: column;
   justify-content: end;
   padding: 15px;
-  background: linear-gradient(
-    transparent 25%,
-    rgba(20,15,20,.65)
-  );
+  background: rgba(20,15,20,.2);
   color: white;
 }
 
 .cover-overlay h2 {
-  font-size: 23px;
+  font-size: 26px;
   margin: 0;
-  font-weight: 900;
-  letter-spacing: -.5px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  text-shadow: 2px 2px 4px #171419;
 }
 
 .cover-overlay p {
@@ -380,35 +408,42 @@ img {
   font-size: 10px;
 }
 
-/* INTRODUCTION */
+/* introduction */
 
 .intro {
-  padding: 13px;
-  background: var(--blush);
-  border: 1px solid var(--pink);
-  margin-bottom: 15px;
+  padding: 17px;
+  width: 97%;
+  margin-left: 7px;
+  background: #f3dce7;
+  border: 1px dashed #a45a76;
+  box-shadow: 5px 5px 0 #d9b4c5;
+  transform: rotate(-.6deg);
 }
 
 .intro h2 {
   margin: 0 0 8px;
   color: var(--wine);
-  font-size: 19px;
-  font-weight: 900;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -1px;
 }
 
 .intro p {
   line-height: 1.8;
-  margin: 6px 0;
+  margin: 7px 0;
 }
 
-/* CURRENT STATUS */
+/* status panel */
 
 .current-status {
   background: var(--black);
   color: white;
-  padding: 12px;
-  margin-bottom: 15px;
-  border-left: 5px solid var(--teal);
+  padding: 13px;
+  width: 96%;
+  margin: 18px 0 19px auto;
+  border-left: 7px solid var(--teal);
+  box-shadow: 4px 5px 0 #c9aebe;
+  transform: rotate(.5deg);
 }
 
 .current-status strong {
@@ -417,17 +452,18 @@ img {
 
 .current-status p {
   line-height: 1.7;
-  margin: 4px 0;
-  font-size: 11px;
+  margin: 5px 0;
+  font-size: 10px;
 }
 
-/* FRIEND SPACE */
+/* friends */
 
 .friends-grid {
   display: grid;
   grid-template-columns: repeat(4,minmax(0,1fr));
-  gap: 10px;
-  margin: 10px 0;
+  gap: 15px 9px;
+  margin: 13px 0;
+  align-items: center;
 }
 
 .friend {
@@ -435,437 +471,50 @@ img {
   min-width: 0;
 }
 
+.friend:nth-child(odd) {
+  transform: rotate(-2.5deg);
+}
+
+.friend:nth-child(even) {
+  transform: rotate(2deg) translateY(6px);
+}
+
 .friend img {
   width: 100%;
   aspect-ratio: 1;
   object-fit: cover;
-  border: 4px solid white;
+  border: 5px solid white;
   outline: 1px solid var(--pink);
   background: var(--blush);
+  box-shadow: 3px 4px 0 #d5b4c2;
 }
 
 .friend a {
   display: block;
-  font-weight: 900;
-  font-size: 10px;
+  font-weight: 700;
+  font-size: 9px;
   margin-top: 5px;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
 
-/* PHOTO GALLERY */
+/* photos */
 
 .photo-grid {
   display: grid;
-  grid-template-columns: repeat(3,minmax(0,1fr));
-  gap: 8px;
-  margin: 10px 0;
+  grid-template-columns: 1.1fr .85fr 1fr;
+  gap: 13px 9px;
+  margin: 14px 0;
+  align-items: center;
 }
 
 .photo {
   position: relative;
   overflow: hidden;
-  border: 4px solid white;
+  border: 5px solid white;
   outline: 1px solid #c5a6b6;
   background: var(--blush);
-}
-
-.photo img {
-  width: 100%;
-  aspect-ratio: 1 / 1.12;
-  object-fit: cover;
-  transition: transform .3s ease;
-}
-
-.photo:hover img {
-  transform: scale(1.06);
-}
-
-.photo-caption {
-  background: var(--black);
-  color: white;
-  padding: 5px;
-  font-family: 'DM Mono', monospace;
-  font-size: 9px;
-  text-align: center;
-}
-
-/* MUSIC COLLECTION */
-
-.music-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.music-list li {
-  padding: 8px;
-  border-bottom: 1px dotted var(--grey);
-  display: flex;
-  justify-content: space-between;
-  gap: 8px;
-  font-size: 11px;
-}
-
-.music-list li:nth-child(odd) {
-  background: #f8eaf0;
-}
-
-.music-list li:nth-child(even) {
-  background: #e6f3f0;
-}
-
-.music-list strong {
-  color: var(--wine);
-}
-
-/* MINI IMAGE COLLAGE */
-
-.collage {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr 1fr;
-  grid-template-rows: 110px 110px;
-  gap: 7px;
-  margin: 12px 0;
-}
-
-.collage img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border: 3px solid white;
-  outline: 1px solid var(--grey);
-}
-
-.collage img:first-child {
-  grid-row: span 2;
-}
-
-/* BLOG ENTRIES */
-
-.blog-entry {
-  padding: 12px;
-  margin-bottom: 9px;
-  background: white;
-  border: 1px solid var(--grey);
-  border-left: 4px solid var(--wine);
-}
-
-.blog-entry:nth-child(even) {
-  border-left-color: var(--teal);
-  background: #f0f7f5;
-}
-
-.blog-entry h3 {
-  color: var(--wine);
-  font-size: 13px;
-  margin: 0 0 5px;
-}
-
-.blog-entry p {
-  line-height: 1.7;
-  margin: 5px 0;
-}
-
-.blog-date {
-  color: var(--muted);
-  font-family: 'DM Mono', monospace;
-  font-size: 9px;
-}
-
-/* COMMENTS */
-
-.comment {
-  display: flex;
-  gap: 10px;
-  padding: 10px 0;
-  border-bottom: 1px dotted var(--grey);
-}
-
-.comment img {
-  width: 48px;
-  height: 48px;
-  flex-shrink: 0;
-  object-fit: cover;
-  border: 3px solid white;
-  outline: 1px solid var(--pink);
-}
-
-.comment-content {
-  min-width: 0;
-  line-height: 1.6;
-}
-
-.comment-content strong {
-  color: var(--wine);
-}
-
-/* DECORATIVE LABELS */
-
-.label {
-  display: inline-block;
-  padding: 4px 7px;
-  background: var(--wine);
-  color: white;
-  font-family: 'DM Mono', monospace;
-  font-size: 9px;
-  margin: 3px 2px 3px 0;
-}
-
-.label.teal {
-  background: var(--deepteal);
-}
-
-.label.pink {
-  background: var(--hotpink);
-}
-
-.label.black {
-  background: var(--black);
-}
-
-/* FOOTER */
-
-.footer {
-  background: var(--black);
-  color: var(--grey);
-  padding: 20px;
-  text-align: center;
-  line-height: 1.9;
-  border-top: 5px solid var(--hotpink);
-  font-family: 'DM Mono', monospace;
-  font-size: 10px;
-}
-
-.footer strong {
-  color: var(--teal);
-}
-
-.footer a {
-  color: var(--pink);
-}
-
-/* RESPONSIVE */
-
-@media(max-width:750px) {
-  .profile-layout {
-    grid-template-columns: 220px minmax(0,1fr);
-    gap: 12px;
-  }
-
-  .friends-grid {
-    grid-template-columns: repeat(3,minmax(0,1fr));
-  }
-}
-
-@media(max-width:580px) {
-  body {
-    padding: 8px;
-  }
-
-  .profile-layout {
-    grid-template-columns: 1fr;
-    padding: 10px;
-  }
-
-  .sidebar {
-    order: 2;
-  }
-
-  .main-content {
-    order: 1;
-  }
-
-  .cover {
-    height: 155px;
-  }
-
-  .friends-grid {
-    grid-template-columns: repeat(4,minmax(0,1fr));
-  }
-
-  .photo-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-  }
-
-  .topbar {
-    flex-wrap: wrap;
-  }
-
-  .navigation a {
-    padding: 9px;
-  }
-}
-
-@media(prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition: none !important;
-    scroll-behavior: auto !important;
-  }
-}
-  
-/* =================================
-   THE MESSY GIRL ERA
-================================= */
-
-:root {
-  --messy-pink: #ed91b6;
-  --messy-wine: #68283e;
-  --messy-teal: #43bdb6;
-  --messy-black: #171419;
-}
-
-/* less perfect background */
-
-body {
-  background-color: #d9aebe;
-  background-image:
-    url("images/leopard-background.jpg");
-  background-size: 380px;
-  background-attachment: fixed;
-}
-
-/* slightly imperfect main frame */
-
-.site {
-  max-width: 1020px;
-  border: 4px solid white;
-  outline: 2px solid #171419;
-  box-shadow: 10px 12px 0 rgba(30,15,25,.3);
-  transform: rotate(-0.2deg);
-}
-
-/* headers shouldn't all behave */
-
-.section-heading {
-  width: fit-content;
-  min-width: 75%;
-  padding: 8px 15px;
-  margin-left: -5px;
-  margin-bottom: 12px;
-  transform: rotate(-0.8deg);
-  box-shadow: 3px 3px 0 rgba(0,0,0,.18);
-}
-
-.section:nth-child(odd) .section-heading {
-  transform: rotate(.7deg);
-  margin-left: 5px;
-}
-
-.section-heading.teal {
-  transform: rotate(1deg);
-  width: 85%;
-}
-
-.section-heading.pink {
-  transform: rotate(-1.5deg);
-  width: 90%;
-}
-
-/* slightly chaotic columns */
-
-.profile-layout {
-  grid-template-columns: 255px minmax(0,1fr);
-  gap: 20px;
-  padding: 20px 17px;
-}
-
-.sidebar {
-  padding-top: 12px;
-}
-
-.main-content {
-  padding-top: 0;
-}
-
-/* make the sections feel collected */
-
-.sidebar .section:nth-child(2) {
-  margin-left: 9px;
-  margin-right: -5px;
-}
-
-.sidebar .section:nth-child(3) {
-  transform: rotate(.8deg);
-  margin-left: -4px;
-}
-
-.sidebar .section:nth-child(4) {
-  margin-left: 7px;
-}
-
-.sidebar .section:nth-child(5) {
-  transform: rotate(-1deg);
-  margin-right: 8px;
-}
-
-.main-content > .section:nth-child(odd) {
-  margin-left: 7px;
-}
-
-.main-content > .section:nth-child(even) {
-  margin-right: 8px;
-}
-
-/* profile picture */
-
-.avatar {
-  width: 94%;
-  height: 230px;
-  margin-left: 5px;
-  transform: rotate(-2deg);
-  border: 6px solid white;
-  outline: 1px solid #8c536b;
-  box-shadow: 5px 6px 0 rgba(0,0,0,.16);
-}
-
-/* cover image */
-
-.cover {
-  height: 215px;
-  transform: rotate(.5deg);
-  margin: 5px 0 14px;
-  border: 5px solid white;
-  box-shadow: 5px 6px 0 rgba(0,0,0,.15);
-}
-
-.cover-overlay h2 {
-  font-size: 26px;
-  text-shadow: 2px 2px 4px #171419;
-}
-
-/* welcome box */
-
-.intro {
-  width: 96%;
-  margin-left: 9px;
-  transform: rotate(-.7deg);
-  background: #f4d8e3;
-  border: 1px dashed #a45a76;
-  box-shadow: 5px 5px 0 #d9b4c5;
-  padding: 17px;
-}
-
-/* status panel */
-
-.current-status {
-  width: 94%;
-  margin-left: auto;
-  margin-right: 4px;
-  transform: rotate(.6deg);
-  background: #242029;
-  border-left: 7px solid var(--messy-teal);
-  box-shadow: 4px 4px 0 #b88a9e;
-}
-
-/* photos: scrapbook energy */
-
-.photo-grid {
-  grid-template-columns: 1.1fr .85fr 1fr;
-  gap: 13px 9px;
-  align-items: center;
+  box-shadow: 3px 4px 0 #d5b4c2;
 }
 
 .photo:nth-child(1) {
@@ -893,8 +542,11 @@ body {
 }
 
 .photo img {
-  aspect-ratio: 1 / 1.2;
-  filter: saturate(.85) contrast(1.05);
+  width: 100%;
+  aspect-ratio: 1 / 1.12;
+  object-fit: cover;
+  filter: saturate(.9) contrast(1.05);
+  transition: transform .3s ease;
 }
 
 .photo:hover {
@@ -902,37 +554,80 @@ body {
   z-index: 5;
 }
 
-/* friends are not a perfectly organised family portrait */
-
-.friends-grid {
-  grid-template-columns: repeat(4,minmax(0,1fr));
-  gap: 15px 9px;
+.photo:hover img {
+  transform: scale(1.06);
 }
 
-.friend:nth-child(odd) {
-  transform: rotate(-3deg);
+.photo-caption {
+  background: var(--black);
+  color: white;
+  padding: 6px 3px;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  text-align: center;
 }
 
-.friend:nth-child(even) {
-  transform: rotate(2.5deg) translateY(7px);
+/* music */
+
+.music-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-.friend:nth-child(3n) {
-  transform: rotate(-1deg) translateY(-4px);
+.music-list li {
+  padding: 9px;
+  border-bottom: 1px dotted var(--grey);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
 }
 
-.friend img {
-  border: 5px solid white;
-  box-shadow: 3px 4px 0 #d5b4c2;
+.music-list li:nth-child(odd) {
+  background: #f8eaf0;
+  transform: rotate(-.3deg);
+}
+
+.music-list li:nth-child(even) {
+  background: #e6f3f0;
+  transform: rotate(.3deg);
+}
+
+.music-list strong {
+  color: var(--wine);
+}
+
+.music-list span {
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  text-align: right;
 }
 
 /* collage */
 
 .collage {
+  display: grid;
   grid-template-columns: 1.3fr .8fr 1fr;
   grid-template-rows: 125px 95px;
   gap: 9px;
+  margin: 14px 0;
   transform: rotate(-.7deg);
+}
+
+.collage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: 4px solid white;
+  outline: 1px solid var(--grey);
+  box-shadow: 3px 4px 0 #c9aebe;
+}
+
+.collage img:first-child {
+  grid-row: span 2;
 }
 
 .collage img:nth-child(2) {
@@ -951,13 +646,16 @@ body {
   transform: rotate(-3deg);
 }
 
-/* diary entries */
+/* diary */
 
 .blog-entry {
-  width: 96%;
-  margin: 12px 0;
-  padding: 15px;
+  padding: 14px;
+  margin: 13px 0;
+  background: white;
+  border: 1px solid var(--grey);
+  border-left: 5px solid var(--wine);
   box-shadow: 3px 4px 0 #e1c5d1;
+  width: 96%;
 }
 
 .blog-entry:nth-child(odd) {
@@ -966,119 +664,159 @@ body {
 }
 
 .blog-entry:nth-child(even) {
+  border-left-color: var(--teal);
+  background: #f0f7f5;
   transform: rotate(-.8deg);
 }
 
-/* music */
-
-.music-list li:nth-child(odd) {
-  transform: rotate(-.4deg);
+.blog-entry h3 {
+  color: var(--wine);
+  font-size: 14px;
+  margin: 5px 0;
 }
 
-.music-list li:nth-child(even) {
-  transform: rotate(.5deg);
+.blog-entry p {
+  line-height: 1.8;
+  margin: 6px 0;
+}
+
+.blog-date {
+  color: var(--muted);
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
 }
 
 /* comments */
+
+.comment {
+  display: flex;
+  gap: 10px;
+  padding: 11px 0;
+  border-bottom: 1px dotted var(--grey);
+}
 
 .comment:nth-child(even) {
   margin-left: 15px;
 }
 
-.comment:nth-child(odd) {
-  margin-right: 10px;
+.comment img {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border: 4px solid white;
+  outline: 1px solid var(--pink);
 }
 
-/* imperfect little labels */
+.comment-content {
+  min-width: 0;
+  line-height: 1.6;
+}
+
+.comment-content strong {
+  color: var(--wine);
+}
+
+/* labels */
 
 .label {
-  transform: rotate(-1deg);
   display: inline-block;
+  padding: 5px 8px;
+  background: var(--wine);
+  color: white;
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
   margin: 4px 3px;
+  transform: rotate(-1deg);
 }
 
 .label:nth-child(even) {
   transform: rotate(2deg);
 }
 
-/* image frames */
-
-.sidebar-photo {
-  transform: rotate(1.5deg);
-  box-shadow: 4px 5px 0 #d4b4c2;
+.label.teal {
+  background: var(--deepteal);
 }
 
-/* make the top feel less corporate */
-
-.topbar {
-  padding: 13px 18px;
-  border-bottom: 2px solid var(--messy-pink);
+.label.pink {
+  background: var(--hotpink);
 }
 
-.logo {
-  font-size: 23px;
-  letter-spacing: -1.5px;
-}
-
-.navigation {
-  justify-content: flex-start;
-  padding-left: 8px;
-}
-
-.navigation a:nth-child(odd) {
-  transform: rotate(-1deg);
-}
-
-.navigation a:nth-child(even) {
-  transform: rotate(1deg);
-}
-
-/* random decorative details */
-
-.section {
-  position: relative;
-}
-
-.sidebar .section:nth-child(3)::after {
-  content: "PERSONAL FILE";
-  position: absolute;
-  right: -4px;
-  top: -8px;
-  background: #e8a0bd;
-  color: #3b2430;
-  padding: 4px 7px;
-  font-family: 'DM Mono', monospace;
-  font-size: 8px;
-  transform: rotate(7deg);
-}
-
-.main-content > .section:nth-child(3)::after {
-  content: "ARCHIVED";
-  position: absolute;
-  right: 4px;
-  top: -5px;
-  color: white;
-  background: #68283e;
-  padding: 5px 8px;
-  font-family: 'DM Mono', monospace;
-  font-size: 8px;
-  transform: rotate(5deg);
+.label.black {
+  background: var(--black);
 }
 
 /* footer */
 
 .footer {
-  background: #171419;
-  border-top: 6px solid #ed91b6;
-  transform: rotate(.15deg);
+  background: var(--black);
+  color: var(--grey);
+  padding: 22px;
+  text-align: center;
+  line-height: 1.9;
+  border-top: 6px solid var(--hotpink);
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
 }
 
-/* mobile */
+.footer strong {
+  color: var(--teal);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.footer a {
+  color: var(--pink);
+}
+
+/* random personal details */
+
+.sidebar .section:nth-child(3) {
+  margin-left: 5px;
+}
+
+.sidebar .section:nth-child(4) {
+  transform: rotate(.5deg);
+}
+
+.sidebar .section:nth-child(5) {
+  margin-left: 7px;
+}
+
+.main-content > .section:nth-child(odd) {
+  margin-left: 6px;
+}
+
+.main-content > .section:nth-child(even) {
+  margin-right: 7px;
+}
+
+/* responsive */
+
+@media(max-width:750px) {
+  .profile-layout {
+    grid-template-columns: 220px minmax(0,1fr);
+    gap: 13px;
+  }
+
+  .friends-grid {
+    grid-template-columns: repeat(3,minmax(0,1fr));
+  }
+}
 
 @media(max-width:580px) {
+  body {
+    padding: 10px 7px;
+  }
+
+  .site {
+    transform: none;
+  }
 
   .profile-layout {
     grid-template-columns: 1fr;
+    padding: 11px;
   }
 
   .sidebar {
@@ -1089,24 +827,41 @@ body {
     order: 1;
   }
 
-  .section-heading {
-    max-width: 95%;
-  }
-
-  .photo-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
+  .cover {
+    height: 170px;
   }
 
   .friends-grid {
     grid-template-columns: repeat(4,minmax(0,1fr));
   }
 
+  .photo-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+
   .collage {
     grid-template-rows: 100px 85px;
   }
 
-  .cover {
-    height: 170px;
+  .topbar {
+    flex-wrap: wrap;
+  }
+
+  .navigation a {
+    padding: 9px;
+  }
+
+  .music-list li {
+    flex-wrap: wrap;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    scroll-behavior: auto !important;
   }
 }
 </style>
@@ -1116,587 +871,270 @@ body {
 
 <div class="site">
 
-  <!-- TOP BAR -->
-
-  <header class="topbar">
-    <div class="logo">
-      spacehey<span>.</span>
-    </div>
-
-    <div class="topbar-right">
-      your personal internet space
-      &nbsp; | &nbsp;
-      <a href="#profile">log in</a>
-    </div>
-  </header>
-
-  <!-- NAVIGATION -->
-
-  <nav class="navigation">
-    <a href="#home">home</a>
-    <a href="#profile">profile</a>
-    <a href="#friends">friends</a>
-    <a href="#photos">photos</a>
-    <a href="#music">music</a>
-    <a href="#blog">blog</a>
-    <a href="#comments">comments</a>
-    <a href="#contact">contact</a>
-  </nav>
-
-  <div class="status-strip">
-    currently online // est. 2010 // welcome to my little corner of the internet
+<header class="topbar">
+  <div class="logo">spacehey<span>.</span></div>
+  <div class="topbar-right">
+    your personal internet space &nbsp; | &nbsp;
+    <a href="#profile">log in</a>
   </div>
-
-  <!-- PROFILE LAYOUT -->
-
-  <main class="profile-layout" id="home">
-
-    <!-- LEFT SIDEBAR -->
-
-    <aside class="sidebar">
-
-      <section class="section" id="profile">
-
-        <h1 class="profile-name">your name</h1>
-
-        <div class="profile-subtitle">
-          she/her · somewhere online
-        </div>
-
-        <img
-          class="avatar"
-          src="images/profile.jpg"
-          alt="My profile photograph"
-        >
-
-        <div class="online-status">
-          ONLINE NOW
-        </div>
-
-        <div class="profile-description">
-          <p>
-            welcome to my page. this is my little
-            corner of the internet.
-          </p>
-
-          <p>
-            <strong>currently:</strong> listening to music
-            and avoiding responsibilities.
-          </p>
-
-          <p>
-            <strong>mood:</strong> somewhere between
-            nostalgic and completely unbothered.
-          </p>
-        </div>
-
-      </section>
-
-      <!-- CONTACT -->
-
-      <section class="section">
-
-        <div class="section-heading teal">
-          contacting me
-        </div>
-
-        <div class="contact-grid">
-          <a href="mailto:you@email.com">send message</a>
-          <a href="#comments">add comment</a>
-          <a href="#friends">view friends</a>
-          <a href="#music">my music</a>
-        </div>
-
-      </section>
-
-      <!-- DETAILS -->
-
-      <section class="section">
-
-        <div class="section-heading wine">
-          the essentials
-        </div>
-
-        <ul class="detail-list">
-          <li><strong>birthday:</strong> xx / xx</li>
-          <li><strong>location:</strong> jakarta</li>
-          <li><strong>occupation:</strong> professional daydreamer</li>
-          <li><strong>status:</strong> online</li>
-          <li><strong>music:</strong> alternative / rock</li>
-          <li><strong>favourite colour:</strong> teal</li>
-        </ul>
-
-      </section>
-
-      <!-- INTERESTS -->
-
-      <section class="section">
-
-        <div class="section-heading pink">
-          my interests
-        </div>
-
-        <div class="interests">
-
-          <div class="interest">
-            <strong>music</strong>
-            alternative, shoegaze, rock
-          </div>
-
-          <div class="interest">
-            <strong>fashion</strong>
-            2000s, vintage, grunge
-          </div>
-
-          <div class="interest">
-            <strong>photography</strong>
-            digicams, film, flash
-          </div>
-
-          <div class="interest">
-            <strong>art</strong>
-            drawing, painting
-          </div>
-
-          <div class="interest">
-            <strong>films</strong>
-            mystery, psychological
-          </div>
-
-          <div class="interest">
-            <strong>other</strong>
-            books, writing, coffee
-          </div>
-
-        </div>
-
-      </section>
-
-      <!-- CAT PICTURE -->
-
-      <section class="section">
-
-        <div class="section-heading">
-          household celebrity
-        </div>
-
-        <img
-          class="sidebar-photo"
-          src="images/cat.jpg"
-          alt="My cat"
-        >
-
-        <p class="profile-subtitle">
-          the actual owner of this website.
-        </p>
-
-      </section>
-
-      <!-- BANDS -->
-
-      <section class="section">
-
-        <div class="section-heading teal">
-          current rotation
-        </div>
-
-        <div class="sidebar-inner">
-          <span class="label">smashing pumpkins</span>
-          <span class="label wine">evanescence</span>
-          <span class="label teal">muse</span>
-          <span class="label pink">nirvana</span>
-          <span class="label">blur</span>
-          <span class="label teal">elder</span>
-          <span class="label">glare</span>
-          <span class="label pink">deftones</span>
-          <span class="label">slowdive</span>
-        </div>
-
-      </section>
-
-    </aside>
-
-    <!-- MAIN CONTENT -->
-
-    <section class="main-content">
-
-      <!-- COVER IMAGE -->
-
-      <section class="cover">
-
-        <img
-          src="images/foggy-forest.jpg"
-          alt="Foggy forest cover photograph"
-        >
-
-        <div class="cover-overlay">
-          <h2>it's your profile.</h2>
-          <p>make yourself at home.</p>
-        </div>
-
-      </section>
-
-      <div class="profile-subtitle">
-        last updated: whenever i remember this exists
-      </div>
-
-      <!-- WELCOME -->
-
-      <section class="section" style="margin-top:15px">
-
-        <div class="section-heading wine">
-          a little introduction
-        </div>
-
-        <div class="intro">
-
-          <h2>well, hello there.</h2>
-
-          <p>
-            welcome to my personal space on the internet.
-            a little archive of everything i love, everything
-            i'm currently obsessed with and everything i
-            haven't quite figured out yet.
-          </p>
-
-          <p>
-            expect music, photographs, random thoughts,
-            questionable amounts of nostalgia and the
-            occasional oversharing incident.
-          </p>
-
-          <p>
-            have a look around. you're welcome here.
-          </p>
-
-          <span class="label">est. 2010</span>
-          <span class="label teal">always online</span>
-          <span class="label pink">no strangers here</span>
-
-        </div>
-
-      </section>
-
-      <!-- CURRENTLY -->
-
-      <section class="current-status">
-
-        <p><strong>currently listening:</strong> the smashing pumpkins</p>
-        <p><strong>currently watching:</strong> something mysterious</p>
-        <p><strong>currently thinking:</strong> probably too much</p>
-        <p><strong>currently doing:</strong> rearranging my entire life</p>
-
-      </section>
-
-      <!-- FRIEND SPACE -->
-
-      <section class="section" id="friends">
-
-        <div class="section-heading teal">
-          my friend space
-        </div>
-
-        <p class="profile-subtitle">
-          the people who make the internet a little less boring.
-        </p>
-
-        <div class="friends-grid">
-
-          <div class="friend">
-            <img src="images/friend-1.jpg" alt="Friend 1">
-            <a href="#">friend one</a>
-          </div>
-
-          <div class="friend">
-            <img src="images/friend-2.jpg" alt="Friend 2">
-            <a href="#">friend two</a>
-          </div>
-
-          <div class="friend">
-            <img src="images/friend-3.jpg" alt="Friend 3">
-            <a href="#">friend three</a>
-          </div>
-
-          <div class="friend">
-            <img src="images/friend-4.jpg" alt="Friend 4">
-            <a href="#">friend four</a>
-          </div>
-
-          <div class="friend">
-            <img src="images/friend-5.jpg" alt="Friend 5">
-            <a href="#">friend five</a>
-          </div>
-
-          <div class="friend">
-            <img src="images/friend-6.jpg" alt="Friend 6">
-            <a href="#">friend six</a>
-          </div>
-
-          <div class="friend">
-            <img src="images/friend-7.jpg" alt="Friend 7">
-            <a href="#">friend seven</a>
-          </div>
-
-          <div class="friend">
-            <img src="images/friend-8.jpg" alt="Friend 8">
-            <a href="#">friend eight</a>
-          </div>
-
-        </div>
-
-      </section>
-
-      <!-- PHOTO ARCHIVE -->
-
-      <section class="section" id="photos">
-
-        <div class="section-heading wine">
-          the photo archive
-        </div>
-
-        <p class="profile-subtitle">
-          collected moments. questionable lighting. good memories.
-        </p>
-
-        <div class="photo-grid">
-
-          <div class="photo">
-            <img src="images/photo-1.jpg" alt="Forest photograph">
-            <div class="photo-caption">somewhere</div>
-          </div>
-
-          <div class="photo">
-            <img src="images/photo-2.jpg" alt="Photography">
-            <div class="photo-caption">late night</div>
-          </div>
-
-          <div class="photo">
-            <img src="images/photo-3.jpg" alt="Photography">
-            <div class="photo-caption">memories</div>
-          </div>
-
-          <div class="photo">
-            <img src="images/photo-4.jpg" alt="Photography">
-            <div class="photo-caption">the city</div>
-          </div>
-
-          <div class="photo">
-            <img src="images/photo-5.jpg" alt="Photography">
-            <div class="photo-caption">no flash</div>
-          </div>
-
-          <div class="photo">
-            <img src="images/photo-6.jpg" alt="Photography">
-            <div class="photo-caption">film diary</div>
-          </div>
-
-        </div>
-
-      </section>
-
-      <!-- COLLAGE -->
-
-      <section class="section">
-
-        <div class="section-heading grey">
-          miscellaneous things
-        </div>
-
-        <div class="collage">
-
-          <img src="images/collage-1.jpg" alt="Personal photograph">
-          <img src="images/collage-2.jpg" alt="Music photograph">
-          <img src="images/collage-3.jpg" alt="Vintage photograph">
-          <img src="images/collage-4.jpg" alt="Personal photograph">
-          <img src="images/collage-5.jpg" alt="Personal photograph">
-
-        </div>
-
-      </section>
-
-      <!-- MUSIC -->
-
-      <section class="section" id="music">
-
-        <div class="section-heading teal">
-          the soundtrack
-        </div>
-
-        <ul class="music-list">
-
-          <li>
-            <strong>the smashing pumpkins</strong>
-            <span>alternative rock</span>
-          </li>
-
-          <li>
-            <strong>evanescence</strong>
-            <span>rock</span>
-          </li>
-
-          <li>
-            <strong>muse</strong>
-            <span>alternative</span>
-          </li>
-
-          <li>
-            <strong>nirvana</strong>
-            <span>grunge</span>
-          </li>
-
-          <li>
-            <strong>blur</strong>
-            <span>britpop</span>
-          </li>
-
-          <li>
-            <strong>pierce the veil</strong>
-            <span>post-hardcore</span>
-          </li>
-
-          <li>
-            <strong>elder</strong>
-            <span>psychedelic rock</span>
-          </li>
-
-          <li>
-            <strong>glare</strong>
-            <span>shoegaze</span>
-          </li>
-
-        </ul>
-
-      </section>
-
-      <!-- BLOG -->
-
-      <section class="section" id="blog">
-
-        <div class="section-heading pink">
-          the diary
-        </div>
-
-        <article class="blog-entry">
-
-          <div class="blog-date">ENTRY 001 · RECENTLY</div>
-
-          <h3>the internet used to feel different.</h3>
-
-          <p>
-            maybe it's nostalgia, maybe it's the fact that
-            everything feels a little too polished nowadays.
-            i miss having somewhere to put random thoughts
-            without worrying about an algorithm.
-          </p>
-
-        </article>
-
-        <article class="blog-entry">
-
-          <div class="blog-date">ENTRY 002 · RECENTLY</div>
-
-          <h3>currently collecting things.</h3>
-
-          <p>
-            photographs, music, memories, random little
-            objects. things that feel nice to hold onto.
-          </p>
-
-        </article>
-
-        <article class="blog-entry">
-
-          <div class="blog-date">ENTRY 003 · RECENTLY</div>
-
-          <h3>nothing particularly interesting.</h3>
-
-          <p>
-            just another day of music, coffee,
-            unfinished projects and an unreasonable
-            number of browser tabs.
-          </p>
-
-        </article>
-
-      </section>
-
-      <!-- COMMENTS -->
-
-      <section class="section" id="comments">
-
-        <div class="section-heading wine">
-          what people are saying
-        </div>
-
-        <div class="comment">
-
-          <img src="images/comment-1.jpg" alt="Commenter">
-
-          <div class="comment-content">
-            <strong>friend one</strong>
-            <p>
-              your page is so cute!! love the photos.
-            </p>
-            <span class="profile-subtitle">recently</span>
-          </div>
-
-        </div>
-
-        <div class="comment">
-
-          <img src="images/comment-2.jpg" alt="Commenter">
-
-          <div class="comment-content">
-            <strong>friend two</strong>
-            <p>
-              adding this to my favourites immediately.
-            </p>
-            <span class="profile-subtitle">recently</span>
-          </div>
-
-        </div>
-
-        <div class="comment">
-
-          <img src="images/comment-3.jpg" alt="Commenter">
-
-          <div class="comment-content">
-            <strong>friend three</strong>
-            <p>
-              what are you listening to lately?
-            </p>
-            <span class="profile-subtitle">recently</span>
-          </div>
-
-        </div>
-
-      </section>
-
-    </section>
-
-  </main>
-
-  <!-- FOOTER -->
-
-  <footer class="footer" id="contact">
-
-    <strong>END OF TRANSMISSION</strong>
-
-    <p>
-      made with love, music and an excessive amount of time online.
-    </p>
-
-    <p>
-      <a href="mailto:you@email.com">email me</a>
-      &nbsp; | &nbsp;
-      <a href="#home">back to top</a>
-    </p>
-
-    <p>© 2026 YOUR NAME · EST. 2010</p>
-
-  </footer>
-
+</header>
+
+<nav class="navigation">
+  <a href="#home">home</a>
+  <a href="#profile">profile</a>
+  <a href="#friends">friends</a>
+  <a href="#photos">photos</a>
+  <a href="#music">music</a>
+  <a href="#blog">blog</a>
+  <a href="#comments">comments</a>
+  <a href="#contact">contact</a>
+</nav>
+
+<div class="status-strip">
+  currently online // est. 2010 // welcome to my little corner of the internet
 </div>
 
+<main class="profile-layout" id="home">
+
+<aside class="sidebar">
+
+<section class="section" id="profile">
+
+<h1 class="profile-name">your name</h1>
+
+<div class="profile-subtitle">
+  she/her · somewhere online
+</div>
+
+<img class="avatar" src="images/profile.jpg" alt="My profile photograph">
+
+<div class="online-status">ONLINE NOW</div>
+
+<div class="profile-description">
+  <p>welcome to my page. this is my little corner of the internet.</p>
+  <p><strong>currently:</strong> listening to music and avoiding responsibilities.</p>
+  <p><strong>mood:</strong> somewhere between nostalgic and completely unbothered.</p>
+</div>
+
+</section>
+
+<section class="section" id="contact">
+<div class="section-heading teal">contacting me</div>
+<div class="contact-grid">
+  <a href="mailto:you@email.com">send message</a>
+  <a href="#comments">add comment</a>
+  <a href="#friends">view friends</a>
+  <a href="#music">my music</a>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading wine">the essentials</div>
+<ul class="detail-list">
+  <li><strong>birthday:</strong> xx / xx</li>
+  <li><strong>location:</strong> jakarta</li>
+  <li><strong>occupation:</strong> professional daydreamer</li>
+  <li><strong>status:</strong> online</li>
+  <li><strong>music:</strong> alternative / rock</li>
+  <li><strong>favourite colour:</strong> teal</li>
+</ul>
+</section>
+
+<section class="section">
+<div class="section-heading pink">my interests</div>
+<div class="interests">
+  <div class="interest"><strong>music</strong>alternative, shoegaze, rock</div>
+  <div class="interest"><strong>fashion</strong>2000s, vintage, grunge</div>
+  <div class="interest"><strong>photography</strong>digicams, film, flash</div>
+  <div class="interest"><strong>art</strong>drawing, painting</div>
+  <div class="interest"><strong>films</strong>mystery, psychological</div>
+  <div class="interest"><strong>other</strong>books, writing, coffee</div>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading">household celebrity</div>
+<img class="sidebar-photo" src="images/cat.jpg" alt="My cat">
+<p class="profile-subtitle">the actual owner of this website.</p>
+</section>
+
+<section class="section">
+<div class="section-heading teal">band rotation</div>
+<div class="sidebar-inner">
+  <span class="label">smashing pumpkins</span>
+  <span class="label">evanescence</span>
+  <span class="label teal">muse</span>
+  <span class="label pink">nirvana</span>
+  <span class="label">blur</span>
+  <span class="label teal">elder</span>
+  <span class="label">glare</span>
+  <span class="label pink">deftones</span>
+  <span class="label">slowdive</span>
+  <span class="label black">pierce the veil</span>
+</div>
+</section>
+
+</aside>
+
+<section class="main-content">
+
+<section class="cover">
+<img src="images/foggy-forest.jpg" alt="Foggy forest cover photograph">
+<div class="cover-overlay">
+  <h2>it's your profile.</h2>
+  <p>make yourself at home.</p>
+</div>
+</section>
+
+<div class="profile-subtitle">
+  last updated: whenever i remember this exists
+</div>
+
+<section class="section" style="margin-top:17px">
+<div class="section-heading wine">a little introduction</div>
+
+<div class="intro">
+  <h2>well, hello there.</h2>
+  <p>welcome to my personal space on the internet. a little archive of everything i love, everything i'm currently obsessed with and everything i haven't quite figured out yet.</p>
+  <p>expect music, photographs, random thoughts, questionable amounts of nostalgia and the occasional oversharing incident.</p>
+  <p>have a look around. you're welcome here.</p>
+  <span class="label">est. 2010</span>
+  <span class="label teal">always online</span>
+  <span class="label pink">no strangers here</span>
+</div>
+</section>
+
+<section class="current-status">
+<p><strong>currently listening:</strong> the smashing pumpkins</p>
+<p><strong>currently watching:</strong> something mysterious</p>
+<p><strong>currently thinking:</strong> probably too much</p>
+<p><strong>currently doing:</strong> rearranging my entire life</p>
+</section>
+
+<section class="section" id="friends">
+<div class="section-heading teal">my friend space</div>
+<p class="profile-subtitle">the people who make the internet a little less boring.</p>
+
+<div class="friends-grid">
+  <div class="friend"><img src="images/friend-1.jpg" alt="Friend 1"><a href="#">friend one</a></div>
+  <div class="friend"><img src="images/friend-2.jpg" alt="Friend 2"><a href="#">friend two</a></div>
+  <div class="friend"><img src="images/friend-3.jpg" alt="Friend 3"><a href="#">friend three</a></div>
+  <div class="friend"><img src="images/friend-4.jpg" alt="Friend 4"><a href="#">friend four</a></div>
+  <div class="friend"><img src="images/friend-5.jpg" alt="Friend 5"><a href="#">friend five</a></div>
+  <div class="friend"><img src="images/friend-6.jpg" alt="Friend 6"><a href="#">friend six</a></div>
+  <div class="friend"><img src="images/friend-7.jpg" alt="Friend 7"><a href="#">friend seven</a></div>
+  <div class="friend"><img src="images/friend-8.jpg" alt="Friend 8"><a href="#">friend eight</a></div>
+</div>
+</section>
+
+<section class="section" id="photos">
+<div class="section-heading wine">the photo archive</div>
+<p class="profile-subtitle">collected moments. questionable lighting. good memories.</p>
+
+<div class="photo-grid">
+  <div class="photo"><img src="images/photo-1.jpg" alt="Forest photograph"><div class="photo-caption">somewhere</div></div>
+  <div class="photo"><img src="images/photo-2.jpg" alt="Photography"><div class="photo-caption">late night</div></div>
+  <div class="photo"><img src="images/photo-3.jpg" alt="Photography"><div class="photo-caption">memories</div></div>
+  <div class="photo"><img src="images/photo-4.jpg" alt="Photography"><div class="photo-caption">the city</div></div>
+  <div class="photo"><img src="images/photo-5.jpg" alt="Photography"><div class="photo-caption">no flash</div></div>
+  <div class="photo"><img src="images/photo-6.jpg" alt="Photography"><div class="photo-caption">film diary</div></div>
+</div>
+</section>
+
+<section class="section">
+<div class="section-heading grey">miscellaneous things</div>
+
+<div class="collage">
+  <img src="images/collage-1.jpg" alt="Personal photograph">
+  <img src="images/collage-2.jpg" alt="Music photograph">
+  <img src="images/collage-3.jpg" alt="Vintage photograph">
+  <img src="images/collage-4.jpg" alt="Personal photograph">
+  <img src="images/collage-5.jpg" alt="Personal photograph">
+</div>
+</section>
+
+<section class="section" id="music">
+<div class="section-heading teal">the soundtrack</div>
+
+<ul class="music-list">
+  <li><strong>the smashing pumpkins</strong><span>alternative rock</span></li>
+  <li><strong>evanescence</strong><span>rock</span></li>
+  <li><strong>muse</strong><span>alternative</span></li>
+  <li><strong>nirvana</strong><span>grunge</span></li>
+  <li><strong>blur</strong><span>britpop</span></li>
+  <li><strong>pierce the veil</strong><span>post-hardcore</span></li>
+  <li><strong>elder</strong><span>psychedelic rock</span></li>
+  <li><strong>glare</strong><span>shoegaze</span></li>
+</ul>
+</section>
+
+<section class="section" id="blog">
+<div class="section-heading pink">the diary</div>
+
+<article class="blog-entry">
+<div class="blog-date">ENTRY 001 · RECENTLY</div>
+<h3>the internet used to feel different.</h3>
+<p>maybe it's nostalgia, maybe it's the fact that everything feels a little too polished nowadays. i miss having somewhere to put random thoughts without worrying about an algorithm.</p>
+</article>
+
+<article class="blog-entry">
+<div class="blog-date">ENTRY 002 · RECENTLY</div>
+<h3>currently collecting things.</h3>
+<p>photographs, music, memories, random little objects. things that feel nice to hold onto.</p>
+</article>
+
+<article class="blog-entry">
+<div class="blog-date">ENTRY 003 · RECENTLY</div>
+<h3>nothing particularly interesting.</h3>
+<p>just another day of music, coffee, unfinished projects and an unreasonable number of browser tabs.</p>
+</article>
+</section>
+
+<section class="section" id="comments">
+<div class="section-heading wine">what people are saying</div>
+
+<div class="comment">
+<img src="images/comment-1.jpg" alt="Commenter">
+<div class="comment-content">
+<strong>friend one</strong>
+<p>your page is so cute!! love the photos.</p>
+<span class="profile-subtitle">recently</span>
+</div>
+</div>
+
+<div class="comment">
+<img src="images/comment-2.jpg" alt="Commenter">
+<div class="comment-content">
+<strong>friend two</strong>
+<p>adding this to my favourites immediately.</p>
+<span class="profile-subtitle">recently</span>
+</div>
+</div>
+
+<div class="comment">
+<img src="images/comment-3.jpg" alt="Commenter">
+<div class="comment-content">
+<strong>friend three</strong>
+<p>what are you listening to lately?</p>
+<span class="profile-subtitle">recently</span>
+</div>
+</div>
+</section>
+
+</section>
+</main>
+
+<footer class="footer">
+<strong>END OF TRANSMISSION</strong>
+<p>made with love, music and an excessive amount of time online.</p>
+<p>
+<a href="mailto:you@email.com">email me</a>
+&nbsp; | &nbsp;
+<a href="#home">back to top</a>
+</p>
+<p>© 2026 YOUR NAME · EST. 2010</p>
+</footer>
+
+</div>
 </body>
 </html>
